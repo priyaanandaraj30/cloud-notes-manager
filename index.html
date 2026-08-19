@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cloud Notes Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    ☁️
+                </div>
+
+                <div>
+                    <h1>Cloud Notes</h1>
+                    <span>Your notes, anywhere.</span>
+                </div>
+
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </header>
+
+
+        <!-- LOGIN -->
+        <section id="loginSection" class="auth-section">
+
+            <div class="auth-logo">
+
+                <div class="cloud">
+                    ☁️
+                </div>
+
+            </div>
+
+            <h2>Welcome Back 👋</h2>
+
+            <p class="auth-subtitle">
+                Sign in to access your cloud notes.
+            </p>
+
+
+            <div class="input-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                >
+
+            </div>
+
+
+            <button id="loginBtn" class="primary-btn">
+                Login
+            </button>
+
+            <button id="registerBtn" class="secondary-btn">
+                Create Account
+            </button>
+
+            <p id="authMessage"></p>
+
+        </section>
+
+
+        <!-- NOTES DASHBOARD -->
+        <section id="notesSection" class="notes-section">
+
+            <div class="dashboard-title">
+
+                <h2>My Notes 📝</h2>
+
+                <p>
+                    Create, edit and manage your notes in the cloud.
+                </p>
+
+            </div>
+
+
+            <div class="toolbar">
+
+                <div class="search-wrapper">
+
+                    <span>🔍</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search your notes..."
+                    >
+
+                </div>
+
+                <button id="newNoteBtn" class="primary-btn">
+                    + New Note
+                </button>
+
+            </div>
+
+
+            <div id="notesContainer"></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- NOTE MODAL -->
+    <div id="noteModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2 id="modalTitle">
+                Create New Note
+            </h2>
+
+
+            <div class="input-group">
+
+                <label for="noteTitle">
+                    Title
+                </label>
+
+                <input
+                    type="text"
+                    id="noteTitle"
+                    placeholder="Enter note title"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="noteContent">
+                    Content
+                </label>
+
+                <textarea
+                    id="noteContent"
+                    placeholder="Write your note here..."
+                ></textarea>
+
+            </div>
+
+
+            <div class="modal-buttons">
+
+                <button
+                    id="saveNoteBtn"
+                    class="primary-btn"
+                >
+                    Save Note
+                </button>
+
+                <button id="cancelBtn">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Firebase + Application JavaScript -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
